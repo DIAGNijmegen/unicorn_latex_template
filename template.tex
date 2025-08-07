@@ -1,0 +1,63 @@
+\documentclass{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{lmodern}
+\usepackage{parskip}
+\usepackage{xcolor}
+\usepackage[pagebackref=true,breaklinks=true,colorlinks,bookmarks=false]{hyperref}
+
+\usepackage[round]{natbib}   % omit 'round' option if you prefer square brackets
+\bibliographystyle{plainnat}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    urlcolor=blue,
+    pdftitle={UNICORN Baseline},
+    pdfauthor={},
+}
+
+\title{\textbf{UNICORN Challenge} \\ \vspace{1mm} \large Enter Solution name here}
+\author{Include all relevant authors here}
+\date{Current date}
+
+
+\begin{document}
+
+\maketitle
+
+\textbf{Contact:} [email adress]
+
+\section*{Overview}
+
+This document should provide a concise technical summary of your approach for the UNICORN Challenge. Describe the models, methods, and tools that you used to solve each of the task types: \textbf{Vision}, \textbf{Language}, and \textbf{Vision-Language}. 
+
+
+\section*{Task XX: Task Title}
+
+
+\subsubsection*{Preprocessing}
+\begin{itemize}[topsep=2pt,itemsep=2pt]
+    \item Describe the preprocessing steps applied, such as tissue segmentation, patch extraction, artifact detection, and sampling strategies.
+\end{itemize}
+
+\subsubsection*{Feature Extraction}
+\begin{itemize}[topsep=2pt,itemsep=2pt]
+    \item Specify the foundation model(s) used for feature extraction.
+    \item Indicate whether the same model was used for both tile-level and slide-level encoding, or if different models were employed.
+\end{itemize}
+
+\subsubsection*{Prediction}
+\begin{itemize}[topsep=2pt,itemsep=2pt]
+    \item Specify the adaptor used for prediction.
+    \item If a custom adaptor was implemented, briefly describe its architecture and functionality and explain how your adaptor differs from the provided adaptors.
+
+\end{itemize}
+
+
+{\small
+	\bibliography{egbib}
+}
+
+\end{document}
